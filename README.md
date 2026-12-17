@@ -54,12 +54,12 @@ A short routine the agent runs at checkpoints, or when something feels off.
 
 ```mermaid
 flowchart LR
-    W(["Working"]) --> O["1. Orient<br/>Where am I?<br/>How did I get here?"]
-    O --> D{"2. Detect<br/>Any warning signs?"}
+    W(["Working"]) --> O["Step 1: Orient<br/>Where am I?<br/>How did I get here?"]
+    O --> D{"Step 2: Detect<br/>Any warning signs?"}
     D -- "no" --> W
-    D -- "yes" --> G["3. Diagnose<br/>What is the main cause?<br/>Which level holds it?"]
-    G --> I["4. Intervene<br/>Fix it at that level"]
-    I --> R["5. Re-enter<br/>New plan + what will<br/>show it worked"]
+    D -- "yes" --> G["Step 3: Diagnose<br/>What is the main cause?<br/>Which level holds it?"]
+    G --> I["Step 4: Intervene<br/>Fix it at that level"]
+    I --> R["Step 5: Re-enter<br/>New plan + what will<br/>show it worked"]
     R --> W
 
     style W fill:#e3f2fd,stroke:#1565c0,color:#1b1b1b
@@ -142,12 +142,12 @@ Stepping back can change more than the plan. It can change how many agents work 
 
 ```mermaid
 flowchart LR
-    subgraph before ["Before: one agent carries everything"]
-        A1["Agent<br/>plans + researches +<br/>builds + tests + fixes"]
+    subgraph one ["Before"]
+        A1["One agent<br/>plans + researches +<br/>builds + tests + fixes"]
     end
 
-    subgraph after ["After stepping back"]
-        O["Lead agent<br/>holds the intent and the plan"]
+    subgraph team ["After stepping back"]
+        O["Lead agent<br/>holds the intent<br/>and the plan"]
         H1["Helper: research"]
         H2["Helper: build"]
         H3["Helper: test"]
@@ -156,8 +156,12 @@ flowchart LR
         O --> H3
     end
 
-    before == "too deep" ==> after
-    after -. "too much coordination: merge back" .-> before
+    subgraph merged ["If coordination costs too much"]
+        M["One agent again,<br/>with a clearer plan"]
+    end
+
+    one == "too deep" ==> team
+    team == "too much overhead" ==> merged
 ```
 
 So you do not have to plan a multi-agent setup up front. The shape can grow when the load calls for it, and shrink
