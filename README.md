@@ -28,8 +28,8 @@ flowchart TD
 
     H -. "is this still making the app faster?" .-> A
 
-    style A fill:#d6f5d6,stroke:#2e7d32
-    style H fill:#ffd9d9,stroke:#c62828
+    style A fill:#d6f5d6,stroke:#2e7d32,color:#1b1b1b
+    style H fill:#ffd9d9,stroke:#c62828,color:#1b1b1b
 ```
 
 Nothing on that path is a mistake on its own. What is missing is the moment where the agent looks up and asks
@@ -62,8 +62,8 @@ flowchart LR
     I --> R["5. Re-enter<br/>New plan + what will<br/>show it worked"]
     R --> W
 
-    style W fill:#e3f2fd,stroke:#1565c0
-    style D fill:#fff8e1,stroke:#f9a825
+    style W fill:#e3f2fd,stroke:#1565c0,color:#1b1b1b
+    style D fill:#fff8e1,stroke:#f9a825,color:#1b1b1b
 ```
 
 1. **Orient.** Where am I compared to the original request? How deep am I?
@@ -91,8 +91,8 @@ flowchart TB
     L6["Implementation<br/><i>the line of code, the command</i>"]
     L1 --> L2 --> L3 --> L4 --> L5 --> L6
 
-    style L1 fill:#d6f5d6,stroke:#2e7d32
-    style L6 fill:#eeeeee,stroke:#757575
+    style L1 fill:#d6f5d6,stroke:#2e7d32,color:#1b1b1b
+    style L6 fill:#eeeeee,stroke:#757575,color:#1b1b1b
 ```
 
 The key rule: **step back only as far as the cause, not to the top every time.**
@@ -109,8 +109,8 @@ flowchart TB
 
     X == "symptom shows up here, cause lives up here: step back to the strategy" ==> S
 
-    style X fill:#ffd9d9,stroke:#c62828
-    style S fill:#fff8e1,stroke:#f9a825
+    style X fill:#ffd9d9,stroke:#c62828,color:#1b1b1b
+    style S fill:#fff8e1,stroke:#f9a825,color:#1b1b1b
 ```
 
 Tweaking the cache size a sixth time will not help. The strategy is wrong, so the fix is a new strategy, and the work
@@ -182,9 +182,9 @@ flowchart TD
     Dr --> NO["⚠️ Often missed:<br/>a drifting agent is not<br/>looking for a reason to stop"]
     NO --> FIX["Add an outside nudge"]
 
-    style OK1 fill:#d6f5d6,stroke:#2e7d32
-    style OK2 fill:#d6f5d6,stroke:#2e7d32
-    style NO fill:#fff8e1,stroke:#f9a825
+    style OK1 fill:#d6f5d6,stroke:#2e7d32,color:#1b1b1b
+    style OK2 fill:#d6f5d6,stroke:#2e7d32,color:#1b1b1b
+    style NO fill:#fff8e1,stroke:#f9a825,color:#1b1b1b
 ```
 
 The last case is the exact failure this skill is about, so an outside nudge helps most there. Some options:
