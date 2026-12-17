@@ -156,7 +156,7 @@ flowchart LR
         O --> H3
     end
 
-    subgraph merged ["If coordination costs too much"]
+    subgraph merged ["Later, if needed"]
         M["One agent again,<br/>with a clearer plan"]
     end
 
